@@ -5,7 +5,7 @@ on:
 jobs:
   secure-rdp:
     runs-on: windows-latest
-    timeout-minutes: 999
+    timeout-minutes: 560
     
   
 
@@ -175,8 +175,8 @@ jobs:
         run: |
           Write-Host "========== RDP ACCESS =========="
           Write-Host "IP:       $env:TAILSCALE_IP"
-          Write-Host "User:     RDP"
+          Write-Host "User:     bia"
           Write-Host "Password: $env:RDP_PASSWORD"
           Write-Host "3D: Mesa llvmpipe (ejecuta 'Activar-3D-en-app.bat' del escritorio para cada app)"
           Write-Host "================================"
-          while ($true) { Start-Sleep -Seconds 1000000 }
+          while ($true) { Start-Sleep -Seconds 1000 }
